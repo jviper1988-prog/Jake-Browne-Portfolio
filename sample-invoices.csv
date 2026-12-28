@@ -1,0 +1,6 @@
+Invoice_ID,Work_Order_ID,Customer,Invoice_Amount
+DEMO-I001,DEMO-W001,Fictional Client A,150.00
+DEMO-I002,DEMO-W002,Fictional Client B,220.00
+DEMO-I003,DEMO-W003,Fictional Client C,95.00
+DEMO-I004,DEMO-W999,Fictional Client D,130.00
+DEMO-I005,DEMO-W005,Fictional Client E,150.00

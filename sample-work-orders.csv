@@ -1,0 +1,5 @@
+Work_Order_ID,Customer,Approved_Amount,Status
+DEMO-W001,Fictional Client A,150.00,Complete
+DEMO-W002,Fictional Client B,200.00,Complete
+DEMO-W003,Fictional Client C,100.00,Complete
+DEMO-W005,Fictional Client Z,150.00,Complete
